@@ -10,6 +10,7 @@ This project contains code and resources for the Pritam Kumar initiative.
 
 1. Clone the repository
 2. Install dependencies
+kumar github
 3. Run the project
 
 ## License
