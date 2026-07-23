@@ -15,3 +15,4 @@ This project contains code and resources for the Pritam Kumar initiative.
 ## License
 
 MIT License
+Diksha Technology (ENG-12)
